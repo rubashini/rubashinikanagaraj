@@ -43,7 +43,9 @@ Dr. SNS Rajalakshmi College of Arts and Science
 ### Connect With Me
 
 - GitHub: [rubashinikanagaraj](https://github.com/rubashinikanagaraj)
-- LinkedIn: Add your LinkedIn profile URL here.
+- LinkedIn: www.linkedin.com/in/
+rubashini-kanagaraj
+
 
 ---
 
